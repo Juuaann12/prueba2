@@ -562,7 +562,7 @@ gris = i.calcularImagenGris()
 #plt.imshow(r)
 #lt.show()
 
-################################################################### filtro resolucion aumentada##############################################
+#################################################################### filtro resolucion aumentada##############################################
 i = Timagenes()
 i.cargarImagen("tiburon.jpeg")
 i.calcularImagenGris()
@@ -597,4 +597,4 @@ plt.axis('off')
 plt.tight_layout()
 plt.show()
 
-
+############## nuevos comandos agregar######
